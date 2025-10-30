@@ -1,0 +1,82 @@
+{
+  "products": [
+    {
+      "img": "src/assets/img copy/DienThoai/iphone_16_pro_max_desert_titan_3552a28ae0.png",
+      "price": "40.990.000 ₫",
+      "name": "iPhone 16 Pro Max 256GB"
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/iphone_16_plus_black_37a9bceca0.png",
+      "price": "25.990.000 ₫",
+      "name": "iPhone 16 Plus 128GB"
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/2023_9_20_638307982103040290_iphone-15-promax-trang-1.jpg",
+      "price": "29.390.000 ₫",
+      "name": "iPhone 15 Pro Max 256GB"
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/2023_9_15_638303935769505085_iphone-15-xanh-1.jpg",
+      "price": "19.690.000 ₫",
+      "name": "iPhone 15 Plus 128GB"
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/bandienthoai/samsung_galaxy_z_flip6_blue_e30111f18f.png",
+      "price": "25.990.000 ₫",
+      "name": "Samsung Galaxy Z Flip6 5G 256GB"
+    }
+  ],
+  "laptops": [
+    {
+      "img": "src/assets/img copy/LapTop/2022_6_7_637902003522707463_macbook-air-m2-2022-vang-1.jpg",
+
+      "price": "29.190.000 ₫",
+      "name": "Macbook Air M2 13 inch 2022 8CPU 10GPU/16GB/256GB"
+    },
+    {
+      "img": "src/assets/img copy/LapTop/2023_6_6_638216322098637123_macbook-air-m2-2023-15-inch-bac-1.jpg",
+
+      "price": "27.590.000 ₫",
+      "name": "MacBook Air 15 inch M2 2023 8CPU 10GPU 8GB/256GB"
+    },
+    {
+      "img": "src/assets/img copy/LapTop/2024_3_20_638465245213555683_macbook-air-m3-13-2024-bac-1.jpg",
+
+      "price": "31.990.000 ₫",
+      "name": "Macbook Air M3 13 2024 8CPU 10GPU/16GB/256GB"
+    },
+    {
+      "img": "src/assets/img copy/LapTop/2024_3_20_638465447957955839_macbook-pro-14-2023-m3-8-cpu-10-gpu-xam (1).jpg",
+
+      "price": "38.190.000 ₫",
+      "name": "MacBook Pro 14 2023 M3 8 CPU/10 GPU/8GB/512GB"
+    }
+  ],
+  "phones": [
+    {
+      "img": "src/assets/img copy/DienThoai/bandienthoai/2024_1_17_638410793331870061_samsung-galaxy-s24-ultra-tim-1.png",
+      "price": "27.990.000 ₫",
+      "name": "Samsung Galaxy S24 Ultra 5G..."
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/bandienthoai/samsung_galaxy_z_flip6_blue_e30111f18f.png",
+      "price": "25.990.000 ₫",
+      "name": "Samsung Galaxy Z Flip6 5G 256GB"
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/iphone_16_pro_max_desert_titan_3552a28ae0.png",
+      "price": "40.990.000 ₫",
+      "name": "iPhone 16 Pro Max 256GB"
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/iphone_16_plus_black_37a9bceca0.png",
+      "price": "25.990.000 ₫",
+      "name": "iPhone 16 Plus 128GB"
+    },
+    {
+      "img": "src/assets/img copy/DienThoai/2023_9_20_638307982103040290_iphone-15-promax-trang-1.jpg",
+      "price": "29.390.000 ₫",
+      "name": "iPhone 15 Pro Max 256GB"
+    }
+  ]
+}
