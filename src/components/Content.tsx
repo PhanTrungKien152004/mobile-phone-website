@@ -13,7 +13,7 @@ interface Product {
   price: string;
   name: string;
 }
-
+ 
 
 
 const Content = () => {
@@ -37,6 +37,29 @@ const Content = () => {
     fetchData("http://localhost:3009/laptops", setLaptops);
     fetchData("http://localhost:3009/phones", setPhones);
   }, []);
+   
+  
+  const handleAddToCart = (product: Product) => {
+    
+    const stored = JSON.parse(localStorage.getItem("cart") || "[]");
+    const index = stored.findIndex((item: Product) => item.id === product.id);
+
+    if (index !== -1) {
+      stored[index].quantity = (stored[index].quantity || 1) + 1;
+    } else {
+      stored.push({ ...product, quantity: 1 });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(stored));
+    alert("🛒 Sản phẩm đã được thêm vào giỏ hàng!");
+  };
+
+  
+  const handleBuyNow = (product: Product) => {
+    handleAddToCart(product);
+    navigate("/cart"); 
+  };
+  
 
   return (
     <div>
@@ -85,10 +108,11 @@ const Content = () => {
                   <p className="gia-DienThoai">{product.price}</p>
                   <p className="name-DienThoai">{product.name}</p>
                   <div className="muavathemsanpham">
-                    <a href="" className="icon-mua" >
-                      Mua <i className="icon-mua ti-shopping-cart"></i>
-                    </a>
-                    <a href="" className="icon-themsanpham" >
+                    
+                    <a href="" className="icon-mua" onClick={(e) =>{e.preventDefault;handleBuyNow(product)} }>
+                        Mua <i className="ti-shopping-cart"></i>
+                      </a>
+                    <a href="" className="icon-themsanpham" onClick={(e) => {e.preventDefault();handleAddToCart(product)}}  >
                       Thêm <i className="ti-plus"></i>
                     </a>
                   </div>
@@ -121,10 +145,10 @@ const Content = () => {
                     <p className="gia-banDienThoai">{item.price}</p>
                     <p className="name-banDienThoai">{item.name}</p>
                     <div className="muavathemsanpham">
-                      <a href="" className="icon-mua" >
+                      <a href="" className="icon-mua" onClick={(e) =>{e.preventDefault;handleBuyNow(item)}} >
                         Mua <i className="ti-shopping-cart"></i>
                       </a>
-                      <a href="" className="icon-themsanpham" >
+                      <a href="" className="icon-themsanpham" onClick={(e) => {e.preventDefault();handleAddToCart(item)}}>
                         Thêm <i className="ti-plus"></i>
                       </a>
                     </div>
@@ -153,10 +177,10 @@ const Content = () => {
                   <p className="gia-banLapTop">{item.price}</p>
                   <p className="name-banLapTop">{item.name}</p>
                   <div className="muavathemsanpham">
-                    <a href="#" className="icon-mua">
+                    <a href="#" className="icon-mua" onClick={(e) =>{e.preventDefault;handleBuyNow(item)}}>
                       Mua <i className="ti-shopping-cart"></i>
                     </a>
-                    <a href="#" className="icon-themsanpham">
+                    <a href="#" className="icon-themsanpham" onClick={(e) => {e.preventDefault();handleAddToCart(item)}}>
                       Thêm <i className="ti-plus"></i>
                     </a>
                   </div>

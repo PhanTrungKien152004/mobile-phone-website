@@ -3,7 +3,7 @@ import Header from "./Header";
 import Footer from "./Footer";
 import { Link, useNavigate } from "react-router-dom";
 import bcrypt from "bcryptjs";
-import { getUsers, setToken } from "../untils/auth";
+import { getUsers, setCurrentUser, setToken } from "../utils/auth";
 
 const Login = () => {
   const [username, setUsername] = useState("");
@@ -27,6 +27,7 @@ const Login = () => {
   if (found) {
     const fakeToken = "token_" + new Date().getTime();
     setToken(fakeToken);
+    setCurrentUser(found);
     alert("Đăng nhập thành công!");
     navigate("/home");
   } else {

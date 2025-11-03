@@ -1,4 +1,4 @@
-
+// utils/auth.tsx
 export const saveUser = (user: any) => {
   const users = JSON.parse(localStorage.getItem("users") || "[]");
   users.push(user);
@@ -19,4 +19,15 @@ export const getToken = () => {
 
 export const logout = () => {
   localStorage.removeItem("token");
+  localStorage.removeItem("currentUser"); 
+};
+
+// ✅ Thêm 2 hàm mới
+export const setCurrentUser = (user: any) => {
+  localStorage.setItem("currentUser", JSON.stringify(user));
+};
+
+export const getCurrentUser = () => {
+  const user = localStorage.getItem("currentUser");
+  return user ? JSON.parse(user) : null;
 };

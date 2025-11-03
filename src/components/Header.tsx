@@ -3,14 +3,14 @@ import { TiUser, TiShoppingCart } from "react-icons/ti";
 import ArrowDropDownIcon from "@mui/icons-material/ArrowDropDown";
 import SearchIcon from "@mui/icons-material/Search";
 import { Link, useNavigate } from "react-router-dom";
-import { getToken, getUsers, logout } from "../untils/auth";
+import { getCurrentUser, getToken, getUsers, logout } from "../utils/auth";
 // import "slick-carousel/slick/slick.css";
 // import "slick-carousel/slick/slick-theme.css";
 // import Slider from "react-slick";
 const Header = () => {
    const navigate = useNavigate();
   const token = getToken();
-  const user = getUsers();
+   const user = getCurrentUser();
 
   const handleLogout = () => {
     logout();
@@ -22,7 +22,7 @@ const Header = () => {
         {/* <!--begin nav--> */}
         <ul id="nav">
           <li>
-            <Link to="/">Trang Chủ</Link>{" "}
+            <Link to="/home">Trang Chủ</Link>{" "}
           </li>
            {!token ? (
             <>
@@ -73,9 +73,21 @@ const Header = () => {
         
         
         {token && user && (
-          <div style={{ display: "flex", alignItems: "center", gap: "10px", marginRight: "20px" }}>
-            <span>{user.username}</span>
-            <button onClick={handleLogout} style={{ marginLeft: "10px" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+            <span style={{ color: "#fff", fontWeight: 500 }}>
+               {user.username}
+            </span>
+            <button
+              onClick={handleLogout}
+              style={{
+                background: "#dc3545",
+                color: "white",
+                border: "none",
+                borderRadius: "6px",
+                padding: "6px 12px",
+                cursor: "pointer",
+              }}
+            >
               Đăng xuất
             </button>
           </div>
